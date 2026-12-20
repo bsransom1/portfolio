@@ -5,7 +5,8 @@ import Image from "next/image";
 import { AnimatePresence, motion } from "framer-motion";
 import { ChevronLeft, ChevronRight, CornerDownRight, X } from "lucide-react";
 import {
-  EDUCATION_HEADER,
+  CURRENT_ROLE,
+  EDUCATION,
   PREVIOUSLY_HIGHLIGHTS,
   type Highlight,
   type HighlightSegment,
@@ -180,8 +181,8 @@ export default function HighlightList() {
   return (
     <>
       <div className="mt-12 w-full space-y-8 text-left">
-          <p className="text-sm leading-relaxed text-neutral-300 md:text-2xl">
-            {EDUCATION_HEADER.map((seg, i) => (
+          <p className="flex items-center justify-center text-center text-sm leading-relaxed text-neutral-300 md:text-2xl">
+            {CURRENT_ROLE.map((seg, i) => (
               <span key={i} className="mr-1.5 inline-flex items-center gap-1 align-middle md:mr-2.5 md:gap-1.5">
                 <SegmentSpan seg={seg} />
               </span>
@@ -197,6 +198,21 @@ export default function HighlightList() {
                 <HighlightRow key={item.id} item={item} onPhotoClick={openGallery} />
               ))}
             </ul>
+          </div>
+
+          <div className="w-0 min-w-full">
+            <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-neutral-500 md:text-sm">
+              Education
+            </p>
+            <p className="text-sm leading-relaxed text-pretty text-neutral-300 md:text-lg">
+              <span className="mr-1.5 inline align-middle md:mr-2">
+                <SegmentSpan seg={EDUCATION[0]} />
+              </span>
+              <span className="inline-flex items-center gap-1 align-middle md:gap-1.5">
+                <SegmentSpan seg={EDUCATION[1]} />
+                <SegmentSpan seg={EDUCATION[2]} />
+              </span>
+            </p>
           </div>
         </div>
 

@@ -2,7 +2,6 @@ import Image from "next/image";
 import HighlightList from "./HighlightList";
 
 const NAME = "Braden Ransom";
-const TITLE = "Software Engineer/Designer";
 
 function ResumeIcon({ className }: { className?: string }) {
   return (
@@ -40,7 +39,7 @@ export default function HomeHero() {
   return (
     <section className="flex min-h-dvh w-full items-center justify-center px-4 py-12 md:px-6 md:py-16">
       {/* Shrink-wrap the column, then center it — keeps profile + highlights on one left rail */}
-      <div className="mx-auto w-fit max-w-full text-left">
+      <div className="mx-auto flex w-fit max-w-full flex-col items-start text-left">
         <div className="flex items-center gap-4 md:gap-8">
           <div className="relative h-24 w-24 shrink-0 overflow-hidden rounded-2xl border border-white/10 bg-neutral-900 shadow-lg md:h-36 md:w-36 md:rounded-3xl">
             <Image
@@ -56,7 +55,6 @@ export default function HomeHero() {
             <h1 className="text-2xl font-semibold tracking-tight text-white sm:text-3xl md:text-5xl">
               {NAME}
             </h1>
-            <p className="mt-1.5 text-sm text-neutral-400 md:mt-2 md:text-xl">{TITLE}</p>
             <div className="mt-3 flex items-center gap-2 md:mt-4 md:gap-2.5">
               {brandSocials.map(({ href, label, iconSrc }) => (
                 <a

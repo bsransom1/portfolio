@@ -19,16 +19,35 @@ export interface Highlight {
   segments: HighlightSegment[];
 }
 
-/** Education header shown above the Previously list (not a bullet). */
-export const EDUCATION_HEADER: HighlightSegment[] = [
-  { kind: "text", value: "B.S. Informatics" },
+/** Current role shown above the Previously list (not a bullet). */
+export const CURRENT_ROLE: HighlightSegment[] = [
+  { kind: "text", value: "Sales/RevOps @ " },
+  {
+    kind: "logo",
+    src: "/logos/corgi-emblem.png",
+    alt: "Corgi",
+    label: "Corgi",
+    emblem: true,
+    href: "https://www.corgi.com",
+  },
+];
+
+/** Formal education line shown below the Previously list. */
+export const EDUCATION: HighlightSegment[] = [
+  {
+    kind: "text",
+    value: "B.S. Informatics, Human-Computer Interaction,",
+  },
   {
     kind: "logo",
     src: "/logos/uci-emblem.png",
     alt: "UC Irvine",
-    label: "UC-Irvine",
     emblem: true,
     href: "https://ics.uci.edu/",
+  },
+  {
+    kind: "text",
+    value: "University of California, Irvine, 2026",
   },
 ];
 
